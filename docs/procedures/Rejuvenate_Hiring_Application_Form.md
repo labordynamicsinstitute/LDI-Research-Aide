@@ -13,7 +13,9 @@ parent: Procedures
 
 3. Delete all responses.
 
-4. Enable new responses.
+4. Enable new responses. The form (as of 2026) should show a banner with a `Manage` button. Re-enable submissions.
+
+![]({{ '/images/google-form-re-enable-submissions.png' | relative_url }})
 
 5. Edit the Form:
     - Application Deadline: change to two days before training date

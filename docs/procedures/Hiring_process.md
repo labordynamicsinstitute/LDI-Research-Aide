@@ -97,7 +97,6 @@ Email template to student listserv, with subject
 
 > LDI is Hiring Undergraduates for [Semester] 2024
 
-
 ​{: .highlight }
 > The Labor Dynamics Institute is looking for 10 RAs to hire for [semester] 2024
 > 
